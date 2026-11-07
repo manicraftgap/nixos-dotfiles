@@ -71,6 +71,8 @@ in
     extraConfig = ''
       audio_output {
         type "pipewire"
+        name "PipeWire Sound Server"
+      }
     '';
   };
 

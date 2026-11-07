@@ -305,7 +305,7 @@ hl.bind(mainMod .. " + SHIFT + ALT + COMMA", hl.dsp.exec_cmd("makoctl restore"))
 
 -- Dictation
 hl.bind(mainMod .. " + CTRL + X", hl.dsp.exec_cmd("voxtype record toggle"))
-hl.bind(mainMod .. " + SHIFT + X ", hl.dsp.exec_cmd("voxtype record start"))
+hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd("voxtype record start"))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd("voxtype record stop"))
 
 -- Zoom
@@ -346,17 +346,5 @@ hl.bind("ALT + N", send("", "BackSpace"), { repeating = true })
 hl.bind("ALT + C", send("CTRL", "BackSpace"), { repeating = true })
 hl.bind("ALT + E", send("", "Return"))
 
-local terminalClasses = {
-	kitty = true,
-}
-
-hl.bind("Caps_Lock", function()
-	local w = hl.get_active_window()
-	if w ~= nil and terminalClasses[w.class] then
-		hl.dispatch(hl.dsp.send_shortcut({ mods = "", key = "space", window = "activewindow" }))
-	else
-		hl.dispatch(hl.dsp.pass({ window = "activewindow" }))
-	end
-end)
-
-hl.bind(mainMod .. " + CTRL + K", hl.dsp.exec_cmd("caps-cycle"))
+-- Caps Cycling
+hl.bind(mainMod .. " + CTRL + C", hl.dsp.exec_cmd("caps-cycle"))
