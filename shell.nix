@@ -38,6 +38,7 @@
       nrs = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles#hyprnix";
       ncg = "nix-collect-garbage -d && sudo nix-collect-garbage -d";
       vim = "nvim";
+      cat = "bat";
       tm = "tmux";
       yz = "yazi";
 
