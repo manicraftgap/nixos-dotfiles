@@ -38,6 +38,17 @@
     };
   };
 
+  services.i2pd = {
+      enable = true;
+      settings = {
+        httpproxy = {
+          enabled = true;
+          address = "127.0.0.1";
+          port = 4444;
+        };
+      };
+    };
+
   # Enable Magic SysRq so you can safely reboot using Alt + Fn + F6 / PrtSc
   boot.kernel.sysctl = {
     "kernel.sysrq" = 1;
@@ -81,12 +92,11 @@
     isNormalUser = true;
     description = "mani";
     shell = pkgs.zsh;
-    extraGroups = [ "networkmanager" "wheel" "input" "uinput" ];
+    extraGroups = [ "networkmanager" "wheel" "input" "uinput" "vboxusers" ];
     packages = with pkgs; [];
   };
 
   virtualisation.virtualbox.host.enable = true;
-  users.extraGroups.vboxusers.members = [ "mani" ];
 
   services.udev.extraRules = ''
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", ATTRS{idProduct}=="0b10", MODE="0660", TAG+="uaccess", TAG+="udev-acl"
