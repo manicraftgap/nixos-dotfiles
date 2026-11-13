@@ -80,7 +80,10 @@ in
     description = "Omnisarch C Metasearch Engine";
     after = [ "network.target" ];
     wantedBy = [ "multi-user.target" ];
-
+    environment = {
+      LD_PRELOAD = "${pkgs.curl-impersonate}/lib/libcurl-impersonate.so";
+      CURL_IMPERSONATE = "chrome150";
+    };
     serviceConfig = {
       ExecStart = "${omnisarch}/bin/omnisarch";
       WorkingDirectory = "${omnisarch}/share/omnisarch";
