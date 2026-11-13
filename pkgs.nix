@@ -84,6 +84,7 @@ in
     pinta
     telegram-desktop
     libreoffice
+    zathura
     mullvad-vpn
     mpv
     normcap
