@@ -59,6 +59,9 @@ in
     (pkgs.callPackage ./helixnotes.nix {})
     go
     gopls
+    pyright
+    jdt-language-server
+    nil
     cisco-packet-tracer_9
     gammastep
     lua-language-server
