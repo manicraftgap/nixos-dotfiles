@@ -92,7 +92,7 @@ in
     mpv
     normcap
     nodejs
-    inputs.openlogi.packages.${system}.default
+    #inputs.openlogi.packages.${system}.default
     yaru-theme
     glfw3-minecraft
     jellyfin-desktop
