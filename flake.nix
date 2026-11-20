@@ -16,11 +16,7 @@
     };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     helium.url = "github:oxcl/nix-flake-helium-browser";
-    millennium.url = "github:SteamClientHomebrew/Millennium/next?dir=packages/nix";
-    openlogi = {
-      url = "github:AprilNEA/OpenLogi?dir=packaging";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    millennium.url = "github:SteamClientHomebrew/Millennium/main?dir=packages/nix";
   };
 
   outputs = { self, nixpkgs, nixos-hardware, home-manager, ... }@inputs: {

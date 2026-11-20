@@ -32,7 +32,7 @@ let
       owner = "gabrielf";
       repo = "omnisearch";
       rev = "master";
-      hash = "sha256-PWT4tezp99dc5OJh+qxt5AoGyQo5FoNaP/JWgFQwvjU=";
+      hash = "sha256-B5SPqLMmdJA+kc+Et1D/0eIxxsNv/gahJVNCAUmifl0=";
     };
 
     nativeBuildInputs = with pkgs; [
