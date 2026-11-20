@@ -200,21 +200,32 @@ hl.bind(
 	mainMod .. " + CTRL + N",
 	hl.dsp.exec_cmd([[
   export PATH=$PATH:/run/current-system/sw/bin:$HOME/.nix-profile/bin
-
-  if pgrep -x hyprsunset >/dev/null; then
-    pkill -x hyprsunset
-    notify-send -u low "   Daylight screen temperature"
+  state="${XDG_RUNTIME_DIR:-/tmp}/nightlight-state"
+ 
+  if ! pgrep -x hyprsunset >/dev/null; then
+    rm -f "$state"
+    hyprsunset >/dev/null 2>&1 &
+    for _ in $(seq 30); do
+      sleep 0.1
+      oledctl sync >/dev/null 2>&1 && break
+    done
+  fi
+ 
+  if [ "$(cat "$state" 2>/dev/null)" = night ]; then
+    hyprctl hyprsunset identity >/dev/null
+    echo day > "$state"
+    notify-send -u low "  Daylight screen temperature"
   else
-    hyprsunset -t 4000 &
+    hyprctl hyprsunset temperature 4000 >/dev/null
+    echo night > "$state"
     notify-send -u low "  Nightlight screen temperature"
   fi
-
-  if grep -q "custom/nightlight" ~/.config/waybar/config.jsonc; then
+ 
+  if grep -q "custom/nightlight" ~/.config/waybar/config.jsonc 2>/dev/null; then
     pkill -SIGUSR2 waybar
   fi
 ]])
 )
-
 -- === Window Management & Tiling ===
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + N", hl.dsp.layout("togglesplit"))
