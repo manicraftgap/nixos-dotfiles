@@ -96,7 +96,6 @@ in
     yaru-theme
     glfw3-minecraft
     jellyfin-desktop
-    ollama
     docker
     proton-vpn
     jdk21

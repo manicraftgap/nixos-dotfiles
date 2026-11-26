@@ -40,15 +40,15 @@
   };
 
   services.i2pd = {
-      enable = true;
-      settings = {
-        httpproxy = {
-          enabled = true;
-          address = "127.0.0.1";
-          port = 4444;
-        };
+    enable = true;
+    settings = {
+      httpproxy = {
+        enabled = true;
+        address = "127.0.0.1";
+        port = 4444;
       };
     };
+  };
 
   # Enable Magic SysRq so you can safely reboot using Alt + Fn + F6 / PrtSc
   boot.kernel.sysctl = {

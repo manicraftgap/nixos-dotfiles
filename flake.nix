@@ -32,10 +32,10 @@
                 { pkgs, ... }:
                 let
                   pname = "learnharness";
-                  version = "0.3.4";
+                  version = "0.7.0";
                   src = pkgs.fetchurl {
-                    url = "https://github.com/amosblomqvist/learnharness/releases/download/v0.3.4/LearnHarness-0.3.4-x86_64.AppImage";
-                    hash = "sha256-Mz1JKFhE8M8CipALAxWDgUoXqLRRqmYsZJPomaeCe6E=";
+                    url = "https://github.com/amosblomqvist/learnharness/releases/download/v0.7.0/LearnHarness-0.7.0-x86_64.AppImage";
+                    hash = "sha256-dyteBNOAy+inKnXb/yaa62pH9NRFJxGx2oBZqHIGdhM=";
                   };
                   appimageContents = pkgs.appimageTools.extract { inherit pname version src; };
                 in
