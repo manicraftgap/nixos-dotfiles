@@ -6,6 +6,7 @@
       ./hardware-configuration.nix
       ./pkgs.nix
       ./omnisearch.nix
+      ./anki.nix
     ];
 
   boot.loader.systemd-boot.enable = true;
