@@ -39,6 +39,9 @@
       window_padding_width = 14;
       confirm_os_window_close = 0;
 
+      # Bell
+      enable_audio_bell = false;
+
       # Cursor styling
       cursor_shape = "block";
       cursor_blink_interval = 0;

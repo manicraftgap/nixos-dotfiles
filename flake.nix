@@ -14,6 +14,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # rustcord = {
+    #     url = "path:/home/mani/RustCord";
+    #     inputs.nixpkgs.follows = "nixpkgs";
+    # };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     helium.url = "github:oxcl/nix-flake-helium-browser";
     millennium.url = "github:SteamClientHomebrew/Millennium/main?dir=packages/nix";

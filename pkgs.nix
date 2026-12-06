@@ -73,6 +73,7 @@ in
     trash-cli
     sqlite
     vesktop
+    #inputs.rustcord.packages.${pkgs.system}.default
     steam-run
     inputs.millennium.packages.${system}.millennium-steam
     samrewritten
