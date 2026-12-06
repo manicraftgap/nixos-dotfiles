@@ -19,6 +19,7 @@ in
     mpd
     rmpc
     waywall
+    (pkgs.callPackage ./cursor-trail.nix { })
     waybar
     prismlauncher
     nitch
