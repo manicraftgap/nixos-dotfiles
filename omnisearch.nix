@@ -68,7 +68,8 @@ let
       runHook preInstall
       install -Dm755 bin/omnisearch $out/bin/omnisarch
       mkdir -p $out/share/omnisarch
-      cp -r static templates $out/share/omnisarch/
+      cp -r static templates locales $out/share/omnisarch/
+      cp example-config.ini $out/share/omnisarch/config.ini
       runHook postInstall
     '';
   };

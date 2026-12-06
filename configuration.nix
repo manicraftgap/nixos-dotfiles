@@ -5,7 +5,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ./pkgs.nix
-      ./omnisearch.nix
+      ./sear.nix
       ./anki.nix
     ];
 
