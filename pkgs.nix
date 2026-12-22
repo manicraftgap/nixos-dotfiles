@@ -57,13 +57,13 @@ in
     piper
     ripgrep
     fd
-    (pkgs.callPackage ./helixnotes.nix {})
+    helixnotes
     go
     gopls
     pyright
     jdt-language-server
     nil
-    cisco-packet-tracer_9
+    (pkgs.callPackage ./pkgs/packettracer9.nix { })
     gammastep
     lua-language-server
     imagemagick
