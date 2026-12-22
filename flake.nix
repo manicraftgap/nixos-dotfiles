@@ -6,6 +6,7 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     elephant.url = "github:abenz1267/elephant";
     oledctl.url = "github:manicraftgap/oledctl/hyprsunset";
+    rustcord.url = "github:VRonGitHub/RustCord";
     egctl.url = "github:manicraftgap/egctl/add-nix-flake";
     walker = {
       url = "github:abenz1267/walker";
@@ -15,10 +16,6 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # rustcord = {
-    #     url = "path:/home/mani/RustCord";
-    #     inputs.nixpkgs.follows = "nixpkgs";
-    # };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     helium.url = "github:oxcl/nix-flake-helium-browser";
   };

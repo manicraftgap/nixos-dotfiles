@@ -22,6 +22,7 @@ in
     (pkgs.callPackage ./cursor-trail.nix { })
     waybar
     prismlauncher
+    pineconemc
     nitch
     hyprlock
     hyprsunset
@@ -75,6 +76,8 @@ in
     vesktop
     #inputs.rustcord.packages.${pkgs.system}.default
     inputs.egctl.packages.${pkgs.system}.default
+    hydralauncher
+    mangohud
     steam-run
     samrewritten
     lumafly
@@ -103,5 +106,7 @@ in
     (python3.withPackages (ps: with ps; [
       tkinter
     ]))
+    llama-cpp-vulkan
+    python3Packages.huggingface-hub
   ];
 }
