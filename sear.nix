@@ -10,13 +10,16 @@
       use_default_settings = {
         engines.keep_only = [
           "duckduckgo"
-          "yahoo"
-          "brave"
           "startpage"
           "mojeek"
           "wikipedia"
         ];
       };
+
+      engines = [
+        { name = "startpage"; disabled = false; }
+        { name = "mojeek";    disabled = false; }
+      ];
 
       server = {
         bind_address = "127.0.0.1";
@@ -28,6 +31,14 @@
 
       search = {
         formats = [ "html" ];
+      };
+
+      outgoing = {
+        request_timeout = 6.0;
+        max_request_timeout = 12.0;
+        pool_connections = 100;
+        pool_maxsize = 20;
+        enable_http2 = true;
       };
     };
   };
