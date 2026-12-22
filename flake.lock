@@ -1,5 +1,24 @@
 {
   "nodes": {
+    "egctl": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797721333,
+        "narHash": "sha256-C2Wv3QEHATBIMevhAnh0sqH4ZmhsRj+HS9WydNfqR5g=",
+        "owner": "manicraftgap",
+        "repo": "egctl",
+        "rev": "33caedfbe421c57653b2558c01f4c14ae077636b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "manicraftgap",
+        "ref": "add-nix-flake",
+        "repo": "egctl",
+        "type": "github"
+      }
+    },
     "elephant": {
       "inputs": {
         "nixpkgs": "nixpkgs",

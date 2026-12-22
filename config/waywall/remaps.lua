@@ -4,6 +4,7 @@ return {
 	remapped_kb = {
 		["CapsLock"] = "F3",
 		["mmb"] = "RIGHTSHIFT",
+		["mb4"] = "0",
 		["a"] = "o",
 		["d"] = "r",
 		["q"] = "a",

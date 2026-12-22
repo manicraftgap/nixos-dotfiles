@@ -101,6 +101,17 @@
 
   services.udev.extraRules = ''
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", ATTRS{idProduct}=="0b10", MODE="0660", TAG+="uaccess", TAG+="udev-acl"
+    SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3367", ATTRS{idProduct}=="1978", MODE="0666"
+    SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3367", ATTRS{idProduct}=="1976", MODE="0666"
+    SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3367", ATTRS{idProduct}=="1966", MODE="0666"
+  '';
+
+  environment.etc."libinput/local-overrides.quirks".text = ''
+    [Endgame Gear OP1 no debounce]
+    MatchUdevType=mouse
+    MatchVendor=0x3367
+    MatchProduct=0x1978
+    ModelBouncingKeys=1
   '';
 
   nixpkgs.config.allowUnfree = true;
@@ -145,7 +156,7 @@
 
   programs.steam = {
     enable = true;
-    package = pkgs.millennium-steam;
+    package = pkgs.steamWithMillennium;
   };
 
   programs.nix-ld = {

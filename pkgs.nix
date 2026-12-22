@@ -74,6 +74,7 @@ in
     sqlite
     vesktop
     #inputs.rustcord.packages.${pkgs.system}.default
+    inputs.egctl.packages.${pkgs.system}.default
     steam-run
     samrewritten
     lumafly
@@ -93,7 +94,6 @@ in
     mpv
     normcap
     nodejs
-    #inputs.openlogi.packages.${system}.default
     yaru-theme
     glfw3-minecraft
     jellyfin-desktop

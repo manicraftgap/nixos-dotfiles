@@ -6,6 +6,7 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
     elephant.url = "github:abenz1267/elephant";
     oledctl.url = "github:manicraftgap/oledctl/hyprsunset";
+    egctl.url = "github:manicraftgap/egctl/add-nix-flake";
     walker = {
       url = "github:abenz1267/walker";
       inputs.elephant.follows = "elephant";
