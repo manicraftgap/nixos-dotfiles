@@ -20,7 +20,6 @@
     # };
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     helium.url = "github:oxcl/nix-flake-helium-browser";
-    millennium.url = "github:SteamClientHomebrew/Millennium/main?dir=packages/nix";
   };
 
   outputs = { self, nixpkgs, nixos-hardware, home-manager, ... }@inputs: {
@@ -30,7 +29,6 @@
         { nixpkgs.hostPlatform = "x86_64-linux"; }
         {
           nixpkgs.overlays = [
-            inputs.millennium.overlays.default
             (final: prev: {
               learnharness = prev.callPackage (
                 { pkgs, ... }:
