@@ -2,6 +2,12 @@
 (() => {
     "use strict";
 
+    const topbarChannelName = "minimal-dark-topbar-menu-hover";
+    const createTopbarChannel = () =>
+        typeof BroadcastChannel === "function"
+            ? new BroadcastChannel(topbarChannelName)
+            : null;
+
     const instanceKey = "__minimalDarkMenuHover";
     const activeControlKey = "__minimalDarkActiveHoverControl";
     const popupRoot = document.documentElement;
@@ -14,10 +20,10 @@
         popupRoot.classList.contains("Notifications_Menu") ||
         popupRoot.className.includes("Notifications");
 
-    /*
-     * Vérifie si le curseur se trouve réellement dans une partie
-     * visible du panneau de notifications.
-     */
+    const topbarPopup = isNotificationsPopup
+        ? "notifications"
+        : popupRoot.classList.contains("Account_Menu") ? "profile" : null;
+
     const isPointInsideNotification = (x, y) => {
         const parts = document.querySelectorAll(
             ".NotificationHeader, .NotificationsMenuScrollable"
@@ -36,7 +42,79 @@
         ".RootMenuButton, .NotificationsButton, .AccountMenu"
     ) === true;
 
-    /* Popup ayant directement accès à son bouton d’origine. */
+    if (topbarPopup) {
+        const channel = createTopbarChannel();
+        let pointerInside = false;
+        let closeTimer = null;
+
+        const cancelClose = () => {
+            clearTimeout(closeTimer);
+            closeTimer = null;
+        };
+
+        const queueClose = () => {
+            if (closeTimer !== null) return;
+
+            closeTimer = setTimeout(() => {
+                closeTimer = null;
+                if (!pointerInside) window.SteamClient?.Window?.Close?.();
+            }, 200);
+        };
+
+        const handlePopupMove = event => {
+            const inside = !isNotificationsPopup ||
+                isPointInsideNotification(event.clientX, event.clientY);
+
+            if (inside) {
+                if (!pointerInside) {
+                    channel?.postMessage({
+                        menu: topbarPopup,
+                        action: "popup-entered",
+                        x: event.screenX,
+                        y: event.screenY
+                    });
+                }
+                pointerInside = true;
+                cancelClose();
+            } else if (pointerInside) {
+                pointerInside = false;
+                queueClose();
+            }
+        };
+
+        const handlePopupLeave = () => {
+            if (!pointerInside) return;
+
+            pointerInside = false;
+            queueClose();
+        };
+
+        const handleTopbarMessage = ({ data }) => {
+            if (data?.menu !== topbarPopup) return;
+
+            if (data.action === "left-button") {
+                if (!pointerInside) queueClose();
+            } else if (data.action === "entered-button") {
+                cancelClose();
+            }
+        };
+
+        const stop = () => {
+            cancelClose();
+            channel?.close();
+            document.removeEventListener("pointermove", handlePopupMove, true);
+            popupRoot.removeEventListener("pointerleave", handlePopupLeave);
+            window.removeEventListener("pagehide", stop);
+        };
+
+        channel?.addEventListener("message", handleTopbarMessage);
+        document.addEventListener("pointermove", handlePopupMove, true);
+        popupRoot.addEventListener("pointerleave", handlePopupLeave);
+        window.addEventListener("pagehide", stop);
+        globalThis[instanceKey] = { stop };
+        return;
+    }
+
     if (isDirectHoverPopup && ownerWindow) {
         let outsideChecks = 0;
         let closing = false;
@@ -151,8 +229,10 @@
         return;
     }
 
-    /* Autres fenêtres de menu. */
-    if (popupRoot.classList.contains("ContextMenuPopup")) {
+    if (
+        popupRoot.classList.contains("ContextMenuPopup") ||
+        popupRoot.classList.contains("MillenniumWindow_ContextMenu")
+    ) {
         let closeTimer = null;
 
         const cancelClose = () => {
@@ -225,17 +305,59 @@
         return;
     }
 
-    /* Fenêtre principale de Steam. */
     let hoverTimer = null;
     let activeResetTimer = null;
+    const topbarChannel = createTopbarChannel();
+    const openedTopbarMenus = new Map();
 
-    /* Les menus classiques s’ouvrent immédiatement. */
+    const getTopbarMenu = control => {
+        if (control.matches(".NotificationsButton")) return "notifications";
+        if (control.matches(".AccountMenu")) return "profile";
+        return null;
+    };
+
+    const pointInOpeningBounds = (state, x, y) => {
+        const { bounds } = state;
+        return x >= bounds.left && x < bounds.right &&
+            y >= bounds.top && y < bounds.bottom;
+    };
+
+    const handleTopbarMove = event => {
+        for (const [menu, state] of openedTopbarMenus) {
+            if (event.screenX === state.x && event.screenY === state.y) continue;
+
+            state.x = event.screenX;
+            state.y = event.screenY;
+
+            const inside = state.control.contains(event.target) ||
+                pointInOpeningBounds(state, state.x, state.y);
+            if (inside === state.inside) continue;
+
+            state.inside = inside;
+            if (!inside) state.opened = false;
+            topbarChannel?.postMessage({
+                menu,
+                action: inside ? "entered-button" : "left-button"
+            });
+        }
+    };
+
+    const handlePopupMessage = ({ data }) => {
+        if (data?.action !== "popup-entered") return;
+
+        const state = openedTopbarMenus.get(data.menu);
+        if (!state || pointInOpeningBounds(state, data.x, data.y)) return;
+
+        state.opened = false;
+        state.inside = false;
+    };
+
+    topbarChannel?.addEventListener("message", handlePopupMessage);
+
     const hoverDelay = 0;
 
-    /* Le menu du compte attend la fin de son agrandissement. */
     const accountMenuDelay = 280;
 
-    /* Les notifications s’ouvrent après une demi-seconde. */
     const notificationsButtonDelay = 500;
 
     const selector =
@@ -301,6 +423,29 @@
                 control.matches(":hover") &&
                 globalThis[activeControlKey] !== control
             ) {
+                const menu = getTopbarMenu(control);
+
+                if (menu) {
+                    if (openedTopbarMenus.get(menu)?.opened) return;
+
+                    const rect = control.getBoundingClientRect();
+                    const offsetX = event.screenX - event.clientX;
+                    const offsetY = event.screenY - event.clientY;
+                    openedTopbarMenus.set(menu, {
+                        control,
+                        opened: true,
+                        inside: true,
+                        x: event.screenX,
+                        y: event.screenY,
+                        bounds: {
+                            left: rect.left + offsetX,
+                            right: rect.right + offsetX,
+                            top: rect.top + offsetY,
+                            bottom: rect.bottom + offsetY
+                        }
+                    });
+                }
+
                 globalThis[activeControlKey] = control;
                 control.click();
             }
@@ -321,10 +466,6 @@
         clearTimeout(activeResetTimer);
         hoverTimer = null;
 
-        /*
-         * Le menu Account conserve son état un peu plus longtemps
-         * afin que sa popup puisse récupérer son bouton d’origine.
-         */
         activeResetTimer = setTimeout(() => {
             activeResetTimer = null;
 
@@ -365,6 +506,8 @@
         event.stopImmediatePropagation();
     };
 
+    document.addEventListener("pointermove", handleTopbarMove, true);
+
     document.addEventListener(
         "pointerover",
         handlePointerOver
@@ -398,6 +541,8 @@
             clearTimeout(hoverTimer);
             clearTimeout(activeResetTimer);
             globalThis[activeControlKey] = null;
+            document.removeEventListener("pointermove", handleTopbarMove, true);
+            topbarChannel?.close();
 
             document.removeEventListener(
                 "pointerover",

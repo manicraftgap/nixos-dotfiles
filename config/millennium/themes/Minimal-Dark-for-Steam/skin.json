@@ -68,7 +68,7 @@
 		},
 		
 		"Alternative color for received/sent messages :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the colors used for sent and received messages in conversations.\n\n- Colored : Use blue for sent messages and light green for received messages.\n- Default Steam colors : Use off-white for sent messages and gray for received messages.",
 		"default": "Colored",
 		"values": {
@@ -82,7 +82,7 @@
 		},
 		
 		"Alternative normal view for favorite contacts :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Use a smaller normal layout for favorite contacts while keeping contact names visible.\n\n- No : Use the default normal layout.\n- Yes : Use the reduced normal layout.\n\nNote : This option only works when compact mode for favorite contacts is disabled in Steam's settings.",
 		"default": "no",
 		"values": {
@@ -96,7 +96,7 @@
 		},
 		
 		"Animated hovering :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether contacts animate when hovered in the friends list.\n\n- No : Disable the hover animation.\n- Yes : Slide contact text to the right on hover.",
 		"default": "yes",
 		"values": {
@@ -110,7 +110,7 @@
 		},
 		
 		"Avatar size :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the avatar size used in the friends list.\n\n- Default : Use medium avatars.\n- Large (known issues) : Use large avatars. Display issues may occur depending on the game description length and friends list window size.\n- Small : Use small avatars.",
 		"default": "Default",
 		"values": {
@@ -128,8 +128,22 @@
 			}
 		},
 		
+		"Category icons :": {
+		"tab": "Friends options (15)",
+		"description": "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
+		"default": "yes",
+		"values": {
+			"no": {},
+			"yes": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/friends_options/category_icons/category_icons.css"
+					}
+				}
+			}
+		},
+		
 		"Font size :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the friends list font size. This setting does not apply in compact mode.\n\n- Default : Use Steam's default font size.\n- Smaller : Use a smaller font size.",
 		"default": "Smaller",
 		"values": {
@@ -143,7 +157,7 @@
 		},
 		
 		"Friends conversation tabs header glow :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the glow and status dot displayed on conversation tabs.\n\n- Default : Show the yellow glow and yellow dot.\n- Hide (only red dot) : Hide the glow and show only the red dot.\n- Hide (only user color dot) : Hide the glow and show only the user-color dot.\n- Hide (only yellow dot) : Hide the glow and show only the yellow dot.\n- User color : Show a user-color glow and user-color dot.",
 		"default": "Default",
 		"values": {
@@ -172,7 +186,7 @@
 		},
 		
 		"Friends list header glow :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether to hide the glow behind the profile picture in the friends list.\n\n- No : Keep the glow effect.\n- Yes : Hide the glow effect.",
 		"default": "no",
 		"values": {
@@ -186,7 +200,7 @@
 		},
 		
 		"Game icon for favorite contacts :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether to display the game icon on the tile of a friend pinned to your favorites.\n\n- No : Hide the game icon on favorite contacts.\n- Yes : Show the game icon on favorite contacts.",
 		"default": "no",
 		"values": {
@@ -200,7 +214,7 @@
 		},		
 
 		"Group chat position :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the position of the group chat block.\n\n- Default (bottom) : Keep Steam's default bottom position.\n- Hide : Hide the group chat block.\n- Top : Move the group chat block to the top.",
 		"default": "Default (bottom)",
 		"values": {
@@ -223,7 +237,7 @@
 		},
 		
 		"Hide footer :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether to hide the footer in the friends list.\n\n- No : Show the footer.\n- Yes : Hide the bottom footer bar.",
 		"default": "yes",
 		"values": {
@@ -237,7 +251,7 @@
 		},
 		
 		"Hide footer (fix) :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Enable the animated replacement for the create-group-chat icon when the friends list footer is hidden.\n\n- No : Do not apply the replacement.\n- Yes : Apply the animated replacement.",
 		"default": "yes",
 		"values": {
@@ -251,7 +265,7 @@
 		},
 		
 		"Hide voice chat :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether to hide the voice chat button in conversations.\n\n- No : Show the voice chat button.\n- Yes : Hide the voice chat button.",
 		"default": "no",
 		"values": {
@@ -265,7 +279,7 @@
 		},
 		
 		"Inverted contact block :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose the alignment of avatars and text in the contact list.\n\n- No : Place avatars on the left and text on the right.\n- Yes : Place avatars on the right and text on the left.",
 		"default": "no",
 		"values": {
@@ -279,7 +293,7 @@
 		},
 		
 		"Offline friends :": {
-		"tab": "Friends options (14)",
+		"tab": "Friends options (15)",
 		"description": "> Choose whether to display the Offline Friends section in the friends list.\n\n- Hide : Hide the section. Offline friends remain available through search.\n- Show : Show the Offline Friends section.",
 		"default": "Show",
 		"values": {
@@ -606,7 +620,7 @@
 		"Alternative border color for context menus :": {
 		"tab": "Global options (14)",
 		"description": "> Choose the border color used by menus and context menus.\n\n- Black : Use black borders.\n- Grey : Use gray borders.",
-		"default": "Black",
+		"default": "Grey",
 		"values": {
 			"Black": {},
 			"Grey": {
@@ -823,7 +837,7 @@
 		
 		"Hover borders on library and WebKit blocks :": {
 		"tab": "Global options (14)",
-		"description": "> Choose whether hovered library and WebKit items use a full border or a bottom border only.\n\n- Bottom only : Apply the user color only to the bottom border.\n- Full borders : Apply the user color to every border.",
+		"description": "> Choose whether hovered library and WebKit items use a full border or a bottom border only.\n\n- Bottom only : Apply the user color only to the bottom border.\n- Full borders : Apply the user color to every border.\n- No borders : No borders.",
 		"default": "Full borders",
 		"values": {
 			"Bottom only": {
@@ -834,6 +848,11 @@
 			"Full borders": {
 			"TargetCss": {
 			"affects": [".*"], "src": "elements/options/global_options/borders_hover_effect/full_library_hover_effect.css"
+					}
+				},
+			"No borders": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/global_options/borders_hover_effect/no_hover_effect.css"
 					}
 				}
 			}
@@ -994,15 +1013,18 @@
 			}
 		},
 		
-		"Compact collections :": {
+		"Capsule glow :": {
 		"tab": "Library options (18)",
-		"description": "> Choose whether to reduce the spacing between game covers in collections.\n\n- No : Use Steam's default spacing.\n- Yes : Use reduced spacing.",
-		"default": "no",
+		"description": "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
+		"default": "yes",
 		"values": {
 			"no": {},
 			"yes": {
 			"TargetCss": {
-			"affects": ["^Steam$"], "src": "elements/options/library_options/compact_collections/compact_collections.css"
+			"affects": ["^Steam$"], "src": "elements/options/library_options/capsule_glow/capsule_glow.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/capsule_glow/capsule_glow.js"
 					}
 				}
 			}
@@ -1030,31 +1052,47 @@
 			"Compact": {
 			"TargetCss": {
 			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/compact_library_labels.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/compact_library_labels.js"
 					}
 				},
 			"Compact (bottom)": {
 			"TargetCss": {
 			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/compact_library_labels_bottom.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/compact_library_labels_bottom.js"
 					}
 				},
-			"Default": {},
+			"Default": {
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/default_library_labels.js"
+					}
+				},
 			"Default (bottom)": {
 			"TargetCss": {
 			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/default_library_labels_bottom.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/library_labels/default_library_labels_bottom.js"
 					}
 				}
 			}
 		},
 		
-		"Compact library :": {
+		"Compact library and collections :": {
 		"tab": "Library options (18)",
-		"description": "> Choose whether to reduce the spacing between game covers in the library.\n\n- No : Use Steam's default spacing.\n- Yes : Use reduced spacing.",
+		"description": "> Choose whether to reduce the spacing between game covers in the library and collections.\n\n- No : Use Steam's default spacing.\n- Yes : Use reduced spacing.",
 		"default": "yes",
 		"values": {
 			"no": {},
 			"yes": {
 			"TargetCss": {
-			"affects": ["^Steam$"], "src": "elements/options/library_options/compact_library/compact_library.css"
+			"affects": ["^Steam$"], "src": "elements/options/library_options/compact_lc/compact_library_collections.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/compact_lc/compact_library_collections.js"
 					}
 				}
 			}
@@ -1167,10 +1205,15 @@
 		
 		"Library game hover glow color :": {
 		"tab": "Library options (18)",
-		"description": "> Choose the glow color used when hovering over game artwork in the library.\n\n- Default : Use a white glow.\n- User color : Use the selected user color.",
+		"description": "> Choose the glow color used when hovering over game artwork in the library.\n\n- Default : Use a white glow.\n- User color : Use the selected user color.\n- No glow : Transparent glow.",
 		"default": "Default",
 		"values": {
 			"Default": {},
+			"No glow": {
+			"TargetCss": {
+			"affects": ["^Steam$"], "src": "elements/options/library_options/games_hover_glow/no_glow_color.css"
+					}
+				},
 			"User color": {
 			"TargetCss": {
 			"affects": ["^Steam$"], "src": "elements/options/library_options/games_hover_glow/hover_games_glow_color.css"
@@ -1274,7 +1317,7 @@
 		},
 		
 		"Bigger buttons :": {
-		"tab": "Overlay options (6)",
+		"tab": "Overlay options (8)",
 		"description": "> Choose whether to enlarge overlay buttons.\n\n- No : Use the default button size.\n- Yes : Use larger buttons.",
 		"default": "no",
 		"values": {
@@ -1287,8 +1330,22 @@
 			}
 		},
 		
+		"Millennium sidebar background ": {
+		"tab": "Overlay options (8)",
+		"description": "> Choose the background style used for the Millennium sidebar.\n\n- Acrylic : Use the default acrylic background.\n- Solid dark color : Use a solid dark background.",
+		"default": "Acrylic",
+		"values": {
+			"Acrylic": {},
+			"Solid dark color": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/overlay_options/millennium/bg_solid_color.css"
+					}
+				}
+			}
+		},
+		
 		"No button labels in list mode :": {
-		"tab": "Overlay options (6)",
+		"tab": "Overlay options (8)",
 		"description": "> Choose whether to hide overlay button labels in list mode.\n\n- No : Show button labels.\n- Yes : Hide button labels and show icons only.",
 		"default": "yes",
 		"values": {
@@ -1302,7 +1359,7 @@
 		},
 		
 		"No button labels in normal mode :": {
-		"tab": "Overlay options (6)",
+		"tab": "Overlay options (8)",
 		"description": "> Choose whether to hide overlay button labels in normal mode.\n\n- No : Show button labels.\n- Yes : Hide button labels and show icons only.",
 		"default": "no",
 		"values": {
@@ -1316,10 +1373,15 @@
 		},
 		
 		"Notification toast border color :": {
-		"tab": "Overlay options (6)",
-		"description": "> Choose where notification toast borders use the selected user color.\n\n- User color on all borders : Apply the user color to every border.\n- User color on top : Apply the user color to the top border only.",
+		"tab": "Overlay options (8)",
+		"description": "> Choose where notification toast borders use the selected user color.\n\n- User color on all borders : Apply the user color to every border.\n- Grey color on all borders : Apply the grey color to every border.\n- User color on top : Apply the user color to the top border only.",
 		"default": "User color on top",
 		"values": {
+			"Grey color on all borders": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/overlay_options/toast/border_color/grey_border.css"
+					}
+				},
 			"User color on all borders": {
 			"TargetCss": {
 			"affects": [".*"], "src": "elements/options/overlay_options/toast/border_color/full_border.css"
@@ -1330,7 +1392,7 @@
 		},
 		
 		"Notification toast text color :": {
-		"tab": "Overlay options (6)",
+		"tab": "Overlay options (8)",
 		"description": "> Choose the text color used in notification toasts.\n\n- Default : Use white text.\n- User color : Use the selected user color.",
 		"default": "Default",
 		"values": {
@@ -1342,23 +1404,40 @@
 				}
 			}
 		},
-		
-		"Millennium sidebar background ": {
-		"tab": "Overlay options (6)",
-		"description": "> Choose the background style used for the Millennium sidebar.\n\n- Acrylic : Use the default acrylic background.\n- Solid dark color : Use a solid dark background.",
-		"default": "Acrylic",
+
+		"Notification toast UI :": {
+		"tab": "Overlay options (8)",
+		"description": "> Choose the UI used for notification toasts.\n\n- Minimal UI : Minimal Dark style.\n- Vanilla UI : Original Steam style.",
+		"default": "Minimal UI",
 		"values": {
-			"Acrylic": {},
-			"Solid dark color": {
+			"Vanilla UI": {},
+			"Minimal UI": {
 			"TargetCss": {
-			"affects": [".*"], "src": "elements/options/overlay_options/millennium/bg_solid_color.css"
+			"affects": [".*"], "src": "elements/options/overlay_options/ui/minimal.css"
+					}
+				}
+			}
+		},
+		
+		"Pixel-aligned Overlay window sizes :": {
+			"tab": "Overlay options (8)",
+			"description": "> Snap overlay window dimensions to the CSS-pixel grid required by the current Windows display scaling after resizing.\n\nNo : No overlay border correction\nYes : Overlay window borders fixed.",
+			"default": "yes",
+			"values": {
+				"no": {},
+				"yes": {
+				"TargetCss": {
+				"affects": [".*"], "src": "elements/options/overlay_options/pixel_align/pixel_overlay.css"
+					},
+				"TargetJs": {
+				"affects": [".*"], "src": "elements/options/overlay_options/pixel_align/pixel_overlay.js"
 					}
 				}
 			}
 		},
 		
 		"Alternative hover effect :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose the hover effect used by games in the sidebar.\n\n- Default : Show a user-color left border.\n- User color gradient : Show a user-color left border and gradient.",
 		"default": "Default",
 		"values": {
@@ -1372,7 +1451,7 @@
 		},
 		
 		"Alternative in-game friends indicator :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose the indicator used for friends who are currently in game.\n\n- Dot #1 : Use a rounded dot.\n- Dot #2 : Use a small rounded dot.\n- Dot #3 : Use a square dot.\n- Dot #4 : Use a small square dot.\n- Minimal Dark alternative #1 : Use the alternative vertical bar.\n- Minimal Dark alternative #2 : Use a horizontal bar.\n- Minimal Dark default : Use the default vertical bar.",
 		"default": "Minimal Dark default",
 		"values": {
@@ -1411,7 +1490,7 @@
 		},
 		
 		"Alternative update color :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose the color of game update notifications in the sidebar.\n\n- Default : Use green.\n- User color : Use the selected user color.",
 		"default": "Default",
 		"values": {
@@ -1424,8 +1503,22 @@
 			}
 		},
 		
+		"Alternative view :": {
+		"tab": "Sidebar options (16)",
+		"description": "> Alternative sidebar layout (includes the friends section).\n\n- No : Minimal defaut view (no margin).\n- Yes : Minimal default with a slight margin.",
+		"default": "no",
+		"values": {
+			"no": {},
+			"yes": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/sidebar_options/view/alternative_view.css"
+					}
+				}
+			}
+		},
+		
 		"Animated mouseover :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether game entries animate when hovered in the sidebar.\n\n- No : Disable the hover animation.\n- Yes : Enable the hover animation.",
 		"default": "yes",
 		"values": {
@@ -1439,7 +1532,7 @@
 		},
 		
 		"Bigger font size :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether to enlarge game names in the sidebar.\n\n- No : Use the normal font size.\n- Yes : Use a larger font size.",
 		"default": "no",
 		"values": {
@@ -1453,7 +1546,7 @@
 		},
 		
 		"Bolder names :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether game names in the sidebar use a bolder font weight.\n\n- No : Use the normal font weight.\n- Yes : Use a bolder font weight.",
 		"default": "no",
 		"values": {
@@ -1467,7 +1560,7 @@
 		},
 		
 		"Game name overflow :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether long game names remain inside the sidebar.\n\n- No : Allow game names to overflow and display in full.\n- Yes : Keep game names within the sidebar on hover.",
 		"default": "yes",
 		"values": {
@@ -1481,7 +1574,7 @@
 		},
 		
 		"Hide left images :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether to hide game cover icons beside names in the sidebar.\n\n- No : Show game cover icons.\n- Yes : Hide game cover icons.",
 		"default": "no",
 		"values": {
@@ -1495,7 +1588,7 @@
 		},
 		
 		"Installed/selected game color :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose the colors used for installed and selected games.\n\n- Minimal Dark : Use beige names and the user color for the selected game.\n- Minimal Dark alternative : Use white names and the user color for the selected game.\n- White : Use white for both game names and the selected game.",
 		"default": "Minimal Dark",
 		"values": {
@@ -1514,7 +1607,7 @@
 		},
 		
 		"Persistent sidebar :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether to keep the sidebar visible on WebKit, Community, and profile pages.\n\n- No : Hide the sidebar on those pages.\n- Yes : Show the sidebar on those pages.\n\nNote : The main filter is not accessible on WebKit pages when this option is enabled.",
 		"default": "no",
 		"values": {
@@ -1528,7 +1621,7 @@
 		},
 		
 		"Pointer fix :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether to fix the sidebar resize pointer when Persistent sidebar is disabled.\n\n- No : Use this setting when Persistent sidebar is enabled.\n- Yes : Use this setting when Persistent sidebar is disabled.",
 		"default": "no",
 		"values": {
@@ -1542,7 +1635,7 @@
 		},
 		
 		"Resize width :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose whether the sidebar uses a fixed width or can be resized manually.\n\n- Fixed position : Use a fixed sidebar width.\n- Manual resize : Allow the sidebar to be resized manually.\n\nNote : This option is not compatible with Persistent sidebar.",
 		"default": "Fixed position",
 		"values": {
@@ -1560,7 +1653,7 @@
 		},
 		
 		"Right sidebar :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose which side of the Steam window displays the sidebar.\n\n- Left : Place the sidebar on the left.\n- Right : Place the sidebar on the right. The resize handle still moves toward the right.",
 		"default": "Left",
 		"values": {
@@ -1574,7 +1667,7 @@
 		},
 		
 		"Selected uninstalled game color :": {
-		"tab": "Sidebar options (15)",
+		"tab": "Sidebar options (16)",
 		"description": "> Choose the color used for selected uninstalled games.\n\n- Minimal Dark : Use red.\n- User color : Use the selected user color.\n- White : Use white.",
 		"default": "Minimal Dark",
 		"values": {
@@ -1593,14 +1686,24 @@
 		},
 		
 		"Show sidebar on mouseover :": {
-		"tab": "Sidebar options (15)",
-		"description": "> Choose whether the sidebar remains visible or appears only on hover.\n\n- Default : Keep the sidebar visible.\n- On hover : Show the sidebar when hovered.\n\nNote : Advanced filters and filter buttons are unavailable in hover mode.",
+		"tab": "Sidebar options (16)",
+		"description": "> Choose how the sidebar appears in the library.\n\n- Default : Keep the sidebar visible.\n- On hover : Reveal the sidebar on hover and shift the library content.\n- On hover (overlay left) : Reveal the sidebar over the left side of the library without shifting the content.\n- On hover (overlay right) : Reveal the sidebar over the right side of the library without shifting the content.\n\nNote : Advanced filters and filter buttons are unavailable in all hover modes.",
 		"default": "Default",
 		"values": {
 			"Default": {},
 			"On hover": {
 			"TargetCss": {
 			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.css"
+					}
+				},
+			"On hover (overlay left)": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_l.css"
+					}
+				},
+			"On hover (overlay right)": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_r.css"
 					}
 				}
 			}
@@ -2046,7 +2149,7 @@
 		},
 		
 		"Alternative root menu icon :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose the icon displayed on the Steam root menu button.\n\n- Minimal Dark : Use the half Steam logo.\n- Minimal Dark #1 : Use the full Steam logo.\n- Minimal Dark #2 : Use the filled rounded Steam logo.\n- Minimal Dark #3 : Use the outlined rounded Steam logo.\n- Minimal Dark #4 : Use the filled square Steam logo.\n- Minimal Dark #5 : Use the outlined square Steam logo.",
 		"default": "Minimal Dark",
 		"values": {
@@ -2080,7 +2183,7 @@
 		},
 		
 		"Animated titlebar :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> This option animates the title area (minimize, maximize/restore, and close buttons).\n\n- No : Static titlebar.\n- Yes : Animate the titlebar.",
 		"default": "Yes",
 		"values": {
@@ -2094,7 +2197,7 @@
 		},
 		
 		"Change UI font :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose the font used throughout the interface.\n\n- Default : Use the default interface font.\n- DePixel : Use DePixel.\n- JetBrains : Use JetBrains Mono.\n- Maria : Use Maria.\n- Monaco : Use Monaco.\n- Orbitron : Use Orbitron.\n- Roboto : Use Roboto.\n- Share Tech : Use Share Tech.\n- Sudo Var : Use Sudo Var.\n\nNote : Some fonts may conflict with Steam text in the root menu when that option is disabled.",
 		"default": "Default",
 		"values": {
@@ -2143,7 +2246,7 @@
 		},
 		
 		"Default pointers :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose the pointer style used throughout the interface.\n\n- Minimal Dark : Use a consistent Minimal Dark pointer everywhere.\n- Steam : Use Steam's default pointers.",
 		"default": "Minimal Dark",
 		"values": {
@@ -2156,8 +2259,33 @@
 			}
 		},
 		
+		"Download state indicator :": {
+		"tab": "Various options (13)",
+		"description": "> Choose whether to display a download state indicator on the topbar download button.\n\n- No indicator : Default appearance.\n- With indicator (full border) : Badge with full border.\n- With indicator (top border only) : Badge with top border only.\n\nNOTE : Select the corresponding option based on your choice for the Hover/active borders topbar option.",
+		"default": "With indicator (full border)",
+		"values": {
+			"No indicator": {},
+			"With indicator (full border)": {
+			"TargetCss": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state_fb.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state.js"
+					}
+				},
+			"With indicator (top border only)": {
+			"TargetCss": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state_tb.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state.js"
+					}
+				}
+			}
+		},
+		
 		"Hide scrollbars :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose whether to display scrollbars throughout the interface.\n\n- Hide : Hide all scrollbars.\n- Show : Show all scrollbars.",
 		"default": "Show",
 		"values": {
@@ -2171,7 +2299,7 @@
 		},
 		
 		"Mouseover animation of settings menu tabs :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose whether category tabs in Settings animate on hover.\n\n- Animated : Use animated hover effects.\n- Static : Use static hover effects.",
 		"default": "Animated",
 		"values": {
@@ -2185,7 +2313,7 @@
 		},
 		
 		"No titlebar (Linux) :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Hide the title bar when using a tiled window manager on Linux.\n\n- No : Keep the title bar. Use this setting on Windows.\n- Yes : Hide the title bar for keyboard-driven tiled window managers on Linux.\n\nNote : Leave this option disabled on Windows.",
 		"default": "no",
 		"values": {
@@ -2198,8 +2326,22 @@
 			}
 		},
 		
+		"Non-Steam game playtime :": {
+		"tab": "Various options (13)",
+		"description": "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
+		"default": "yes",
+		"values": {
+			"no": {},
+			"yes": {
+			"TargetJs": {
+			"affects": [".*"], "src": "elements/options/various_options/playtime/ns_playtime.js"
+					}
+				}
+			}
+		},
+		
 		"Pure black color (OLED) :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose whether to use pure black backgrounds for OLED displays.\n\n- No : Use the default dark colors.\n- Yes : Use pure black backgrounds.",
 		"default": "no",
 		"values": {
@@ -2212,8 +2354,27 @@
 			}
 		},
 		
+		"Settings tabs layout :": {
+		"tab": "Various options (13)",
+		"description": "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
+		"default": "Horizontal",
+		"values": {
+			"Vertical": {},
+			"Horizontal": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/various_options/layout/horizontal_layout.css"
+					}
+				},
+			"Horizontal (alt)": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/various_options/layout/horizontal_layout_ms.css"
+					}
+				}
+			}
+		},
+		
 		"Windows 10 corner fix :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose whether to correct the upper-left and upper-right window corners on Windows 10.\n\n- No : Do not apply the Windows 10 corner fix.\n- Yes : Apply the Windows 10 corner fix.\n\nNote : When this option is enabled, disable Top bar corner consistency.",
 		"default": "no",
 		"values": {
@@ -2227,7 +2388,7 @@
 		},
 		
 		"Windows corner fix :": {
-		"tab": "Various options (10)",
+		"tab": "Various options (13)",
 		"description": "> Choose whether all top bar buttons use the same corner radius.\n\n- No : Keep the default corner radius values.\n- Yes : Use the same corner radius for every top bar button.\n\nNote : When this option is enabled, disable Windows 10 corner fix.",
 		"default": "yes",
 		"values": {
@@ -2241,7 +2402,7 @@
 		},
 		
 		"Alternative UI for new Steam menu :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose an alternative layout for the new Steam Store menu.\n\n- Minimal new UI : Use the standard Minimal Dark layout.\n- Minimal new UI (buttons) : Use the Minimal Dark layout with buttons.\n- Minimal new UI (compact buttons) : Use the compact Minimal Dark layout with buttons.\n- Minimal new UI (compact) : Use the compact Minimal Dark layout.\n- Ultra compact : Show only the icon at the default size.\n- Ultra compact #1 : Show only the icon at a compact size.",
 		"default": "Minimal new UI (compact)",
 		"values": {
@@ -2275,7 +2436,7 @@
 		},
 		
 		"Block backgrounds :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose the background style used by news and game update blocks.\n\n- Blurred : Use blurred backgrounds.\n- Full dark : Use solid dark backgrounds without transparency.",
 		"default": "Blurred",
 		"values": {
@@ -2289,7 +2450,7 @@
 		},
 		
 		"Carousel arrow borders :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to display borders around carousel arrows on WebKit pages.\n\n- No : Hide carousel arrow borders.\n- Yes : Show carousel arrow borders.",
 		"default": "yes",
 		"values": {
@@ -2303,7 +2464,7 @@
 		},
 		
 		"Compact WebKit :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to hide the left sidebar on the WebKit home page.\n\n- Hide : Hide the left sidebar.\n- Show : Show the left sidebar.",
 		"default": "Hide",
 		"values": {
@@ -2317,7 +2478,7 @@
 		},
 		
 		"Event background :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose the background used by Steam event pages.\n\n- Black background : Replace the event artwork with a dark background.\n- Default background : Show the default event artwork.",
 		"default": "Default background",
 		"values": { 
@@ -2331,7 +2492,7 @@
 		},
 		
 		"Event header :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to display the event artwork header on the WebKit home page.\n\n- Hide : Hide the event artwork header.\n- Minimal Dark default : Show the event artwork header.",
 		"default": "Minimal Dark default",
 		"values": {
@@ -2344,8 +2505,22 @@
 			}
 		},
 		
+		"Homepage gift card section :": {
+		"tab": "Webkit options (15)",
+		"description": "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
+		"default": "yes",
+		"values": {
+			"no": {},
+			"yes": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/webkit_options/gift/hide_gift.css"
+					}
+				}
+			}
+		},
+		
 		"Hide '+ Add a Showcase' :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to hide the \"+ Add a Showcase\" control on your Steam profile.\n\n- No : Show the control.\n- Yes : Hide the control.\n\nNote : When hidden, you cannot add a new showcase until this option is disabled.",
 		"default": "no",
 		"values": {
@@ -2359,7 +2534,7 @@
 		},
 		
 		"Hide footers :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to hide legal information in WebKit page footers.\n\n- Hide : Hide footer legal information.\n- Show : Show footer legal information.",
 		"default": "Hide",
 		"values": {
@@ -2373,7 +2548,7 @@
 		},
 		
 		"Hide VAC ban information on profiles :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to hide VAC ban information on user profiles.\n\n- No : Show VAC ban information.\n- Yes : Hide VAC ban information.",
 		"default": "no",
 		"values": {
@@ -2387,7 +2562,7 @@
 		},
 		
 		"Profile borders :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether to display borders around blocks on profile pages.\n\n- No : Hide profile block borders.\n- Yes : Show profile block borders.",
 		"default": "no",
 		"values": {
@@ -2401,7 +2576,7 @@
 		},
 		
 		"Profile headers :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose the header style used on Steam profile pages.\n\n- Minimal (for Steam profile themes) : Use Minimal styling while preserving colors from Steam profile themes.\n- Minimal default : Use the default Minimal Dark headers.\n- Vanilla profiles : Use Steam's vanilla profile headers.",
 		"default": "Minimal default",
 		"values": {
@@ -2420,7 +2595,7 @@
 		},
 		
 		"Profiles :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether profile blocks use blurred or solid backgrounds.\n\n- Minimal Dark : Use blurred blocks.\n- No blurred blocks : Use solid black blocks.",
 		"default": "Minimal Dark",
 		"values": {
@@ -2434,7 +2609,7 @@
 		},
 		
 		"Solid profile background color :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether profile pages display custom artwork or a solid dark background.\n\n- Default : Show profile images and videos.\n- Solid color : Use a solid dark background without images or videos.",
 		"default": "Default",
 		"values": {
@@ -2448,7 +2623,7 @@
 		},
 		
 		"URL bar :": {
-		"tab": "Webkit options (14)",
+		"tab": "Webkit options (15)",
 		"description": "> Choose whether the URL bar is always visible, always hidden, or shown only on hover.\n\n- Hide : Hide the URL bar.\n- Show only on hover : Show the URL bar only on hover.\n- Visible : Keep the URL bar visible.",
 		"default": "Visible",
 		"values": {
@@ -2464,6 +2639,43 @@
 				},
 			"Visible": {}
 			}
+		},
+		
+		"Achievement Manager sidebar view :": {
+		"tab": "# Plugin options (2)",
+		"description": "> Choose how the buttons are displayed in the Achievement Manager plugin's sidebar.\n\n- Default : Default button view.\n- Small button : Small button view.\n- Large button : Large button view.",
+		"default": "Small buttons",
+		"values": {
+			"Default": {},
+			"Large buttons": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/plugin_options/amw/button_view.css"
+					}
+				},
+			"Small buttons": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/plugin_options/amw/small_button_view.css"
+					}
+				}
+			}
+		},		
+		
+		"HLTB plugin size :": {
+		"tab": "# Plugin options (2)",
+		"description": "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+		"default": "Minimal size",
+		"values": {
+			"Minimal size": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/plugin_options/hltb/minimal_size.css"
+					}
+				},
+			"Vanilla size": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/plugin_options/hltb/vanilla_size.css"
+					}
+				}
+			}
 		}
 },
 
@@ -2473,7 +2685,7 @@
 	"author": "SaiyajinK",
 	"description": "Highly customizable dark minimalist skin for Steam.",
 	"name": "Minimal Dark",
-	"version": "6.0.7",
+	"version": "6.8.5",
 
 	"github": {
 		"owner": "SaiyajinK",
@@ -2495,7 +2707,7 @@
 		"Customizable"
 	],
   
-	"header_image": "https://i.imgur.com/h75s8C4.jpeg",
-	"splash_image": "https://i.imgur.com/h75s8C4.jpeg"
+	"header_image": "https://raw.githubusercontent.com/SaiyajinK/SaiyajinK/root/millennium_header_animated.webp",
+	"splash_image": "https://raw.githubusercontent.com/SaiyajinK/SaiyajinK/root/millennium_header_animated.webp"
 
 }

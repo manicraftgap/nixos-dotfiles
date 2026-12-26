@@ -41,17 +41,18 @@
 | Category | Options |
 |----------|:--------:|
 | 👤 Account | 4 |
-| 👥 Friends | 14 |
+| 👥 Friends | 15 |
 | 🎮 Gamepage | 19 |
 | 🌐 Global | 14 |
 | 📚 Library | 18 |
 | 🪪 Miniprofile | 2 |
-| 🎯 Overlay | 6 |
-| 📂 Sidebar | 15 |
+| 🎯 Overlay | 8 |
+| 📂 Sidebar | 16 |
 | 🔝 Topbar | 20 |
-| 🧩 Various | 10 |
-| 🌍 Webkit | 14 |
-| **Total** | **136** |
+| 🧩 Various | 13 |
+| 🌍 Webkit | 15 |
+| 🎛️ Plugin | 2 |
+| **Total** | **146** |
 
 </p>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -135,6 +136,14 @@ _Large (known issues)_ :<br>
 _Small_ :<br>
 <img src="https://github.com/user-attachments/assets/b5dbe66a-eeec-44eb-a59f-9175e58bf87c"></p></details>
 
+<details><summary>Category icons :</summary><br>  
+
+_No_ :<br>
+<img src="https://github.com/user-attachments/assets/b82a7842-942e-4508-8892-d2b7f93ad191"></p>
+
+_Yes_ :<br>
+<img src="https://github.com/user-attachments/assets/f3ab8291-1bed-42ad-95f1-287b1a2f4b09"></p></details>
+
 <details><summary>Font size :</summary><br>  
 
 _Default_ :<br>
@@ -167,6 +176,14 @@ _No_ :<br>
 
 _Yes_ :<br>
 <img src="https://github.com/user-attachments/assets/3c0112a6-941a-4e1c-a350-af3a56cb6209"></p></details>
+
+<details><summary>Game icon for favorite contacts :</summary><br>
+
+_No_ :<br>
+<img src="https://github.com/user-attachments/assets/d88fefa4-998b-4ba5-8a32-e15dca685097"></p>
+
+_Yes_ :<br>
+<img src="https://github.com/user-attachments/assets/b2c78b7e-dcdb-469d-93bb-4701f4a9cc54"></p></details>
 
 <details><summary>Group chat position :</summary><br>  
 
@@ -559,13 +576,13 @@ _no_ :<br>
 _yes_ :<br>
 <img src="https://github.com/user-attachments/assets/249145e9-e686-41c7-a69e-4278c21740f1"></p></details>
 
-<details><summary>Compact collections :</summary><br>  
+<details><summary>Capsule glow :</summary><br>  
 
 _no_ :<br>
-<img src="https://github.com/user-attachments/assets/264ac512-0a8c-416f-abca-8c0604808fd0"></p>
+<img src="https://github.com/user-attachments/assets/192fb957-9549-4e74-ac6b-36a4dd6a97be"></p>
 
 _yes_ :<br>
-<img src="https://github.com/user-attachments/assets/fbb83223-3751-4365-9aad-37aa15aa6275"></p></details>
+<img src="https://github.com/user-attachments/assets/6e7a67fb-2655-418d-958e-e3a23fc71cd0"></p></details>
 
 <details><summary>Compact filters :</summary><br>  
 
@@ -583,13 +600,13 @@ _Compact_ :<br>
 _Default_ :<br>
 <img src="https://github.com/user-attachments/assets/dd69b368-e401-479c-b568-d4f4bbc25dbb"></p></details>
 
-<details><summary>Compact library :</summary><br>  
+<details><summary>Compact library and collections :</summary><br>  
 
 _no_ :<br>
-<img src="https://github.com/user-attachments/assets/02f7fe02-3111-42fb-b12e-1b1843c4365c"></p>
+<img src="https://github.com/user-attachments/assets/264ac512-0a8c-416f-abca-8c0604808fd0"></p>
 
 _yes_ :<br>
-<img src="https://github.com/user-attachments/assets/c1c6e036-9a9e-411a-af37-3c511468fcd0"></p></details>
+<img src="https://github.com/user-attachments/assets/fbb83223-3751-4365-9aad-37aa15aa6275"></p></details>
 
 <details><summary>Compact mode :</summary><br>  
 
@@ -708,7 +725,7 @@ _Show_ :<br>
 
 <hr>
 
-### <ins>Overlay options</ins> (6) : 
+### <ins>Overlay options</ins> (8) : 
 
 <details><summary>Bigger buttons :</summary><br>  
 
@@ -717,6 +734,14 @@ _no_ :<br>
 
 _yes_ :<br>
 <img src="https://github.com/user-attachments/assets/9689347c-2299-4478-b10c-225e27d21969"></p></details>
+
+<details><summary>Millennium sidebar background :</summary><br>  
+
+_Acrylic_ :<br>
+<img src="https://github.com/user-attachments/assets/c4044e99-b339-4b83-acb9-02bb912a896b"></p>
+
+_Solid dark color_ :<br>
+<img src="https://github.com/user-attachments/assets/ea48556b-2dcb-4179-be6a-ab57b064c5ad"></p></details>
 
 <details><summary>No button labels in list mode :</summary><br>  
 
@@ -750,13 +775,21 @@ _Default_ :<br>
 _User color_ :<br>
 <img src="https://github.com/user-attachments/assets/635e0e35-b638-4639-9078-87f8005a8277"></p></details>
 
-<details><summary>Millennium sidebar background :</summary><br>  
+<details><summary>Notification toast UI :</summary><br>  
 
-_Acrylic_ :<br>
-<img src="https://github.com/user-attachments/assets/c4044e99-b339-4b83-acb9-02bb912a896b"></p>
+_Vanilla UI_ :<br>
+<img src="https://github.com/user-attachments/assets/b29d64e7-eeeb-467f-943c-315bc89bb40c"></p>
 
-_Solid dark color_ :<br>
-<img src="https://github.com/user-attachments/assets/ea48556b-2dcb-4179-be6a-ab57b064c5ad"></p></details>
+_Minimal UI_ :<br>
+<img src="https://github.com/user-attachments/assets/2220be1c-159b-4302-825b-2dae0037acd0"></p></details>
+
+<details><summary>Pixel-aligned Overlay window sizes :</summary><br>  
+
+_No_ :<br>
+<img src="https://github.com/user-attachments/assets/3fc5bddc-7874-4bf3-bfa5-5906e54734a4"></p>
+
+_Yes_ :<br>
+<img src="https://github.com/user-attachments/assets/7eb23a40-bb74-420e-ada0-d55753d25049"></p></details>
 
 <hr>
 
@@ -800,6 +833,14 @@ _Default_ :<br>
 
 _User color_ :<br>
 <img src="https://github.com/user-attachments/assets/fce7cfd8-1cce-4f8f-a3c5-b3b8b088e59d"></p></details>
+
+<details><summary>Alternative view :</summary><br> 
+
+_No_ :<br>
+<img src="https://github.com/user-attachments/assets/2c41e07f-1d3e-4b11-8229-056012eff5d8"></p>
+
+_Yes_ :<br>
+<img src="https://github.com/user-attachments/assets/15dae106-a2ef-4c0a-acc3-206c29526f65"></p></details>
 
 <details><summary>Animated mouseover :</summary><br> 
 
@@ -1084,7 +1125,7 @@ _yes_ :<br>
 
 <hr>
 
-### <ins>Various options</ins> (10) : 
+### <ins>Various options</ins> (13) : 
 
 <details><summary>Alternative root menu icon :</summary><br>  
 
@@ -1142,6 +1183,17 @@ _Minimal Dark_ :<br>
 _Steam_ :<br>
 <img src="https://github.com/user-attachments/assets/5f4f3e1c-7eea-4e5f-b83b-8dc468ea9f0c"></p></details>
 
+<details><summary>Download state indicator :</summary><br>  
+
+_No indicator_ :<br>
+<img src="https://github.com/user-attachments/assets/03a7f68a-386e-4cca-844b-6c4cc6c456d1"></p>
+
+_With indicator (full border)_ :<br>
+<img src="https://github.com/user-attachments/assets/379bdd3e-f9c2-4772-a5d3-caf1b3b6b54d"></p>
+
+_With indicator (top border only)_ :<br>
+<img src="https://github.com/user-attachments/assets/cfdd08f3-075b-44cb-8cbd-4bf5a2d4cbc2"></p></details>
+
 <details><summary>Hide scrollbars :</summary><br>  
 
 _Hide_ :<br>
@@ -1163,10 +1215,29 @@ _Static_ :<br>
 _yes_ :<br>
 <img src="https://github.com/user-attachments/assets/02d66245-6dbc-4353-97fd-8d78f4638d66"></p></details>
 
+<details><summary>Non-Steam game playtime :</summary><br>  
+
+_no_ :<br>
+<img src="https://github.com/user-attachments/assets/fa9e1dcc-fdcd-4cc8-8416-e5b219ab1a25"></p>
+
+_yes_ :<br>
+<img src="https://github.com/user-attachments/assets/9a0d925f-b513-498b-9463-509ee9e9bc63"></p></details>
+
 <details><summary>Pure black color (OLED) :</summary><br>  
 
 _yes_ :<br>
 <img src="https://github.com/user-attachments/assets/a6a8dadc-98e9-409d-b303-691d87c94ca1"></p></details>
+
+<details><summary>Settings tabs layout :</summary><br>  
+
+_Vertical_ :<br>
+<img src="https://github.com/user-attachments/assets/53b52f82-3923-4afe-8303-4c8de6f1a0b7"></p>
+
+_Horizontal_ :<br>
+<img src="https://github.com/user-attachments/assets/223f5ed8-c3a5-481a-aef6-2c9c0f90b9bc"></p>
+
+_Horizontal (alt)_ :<br>
+<img src="https://github.com/user-attachments/assets/028eed28-1754-4fd1-9159-08980881906d"></p></details>
 
 <details><summary>Windows 10 corner fix :</summary><br>  
 
@@ -1186,7 +1257,7 @@ _yes_ :<br>
 
 <hr>
 
-### <ins>Webkit options</ins> (14) : 
+### <ins>Webkit options</ins> (15) : 
 
 <details><summary>Alternative UI for new Steam menu :</summary><br>  
 
@@ -1244,6 +1315,14 @@ _Hide_ :<br>
 
 _Minimal Dark default_ :<br>
 <img src="https://github.com/user-attachments/assets/065b66b3-1a33-432f-9247-79a2a6886a0f"></p></details>
+
+<details><summary>Homepage gift card section :</summary><br>  
+
+_no_ :<br>
+<img src="https://github.com/user-attachments/assets/a8f5cb8b-fd4c-423c-84b6-a84ccf6dfd30"></p>
+
+_yes_ :<br>
+<img src="https://github.com/user-attachments/assets/977809ab-4ac8-4bf6-be95-e5ff1431326b"></p></details>
 
 <details><summary>Hide '+ Add a Showcase' :</summary><br>  
 
@@ -1311,6 +1390,29 @@ _Show only on hover_ :<br>
 
 _Visible_ :<br>
 <img src="https://github.com/user-attachments/assets/676157b8-31f3-4530-95d5-0a501f6900ca"></p></details><br>
+
+<hr>
+
+### <ins># Plugin options</ins> (2) : 
+
+<details><summary>Achievement Manager sidebar view :</summary><br>  
+
+_Default_ :<br>
+<img src="https://github.com/user-attachments/assets/5cc67a19-74ea-4103-8117-8daadc3ea30a"></p>
+
+_Large button_ :<br>
+<img src="https://github.com/user-attachments/assets/29e3deda-4b45-4568-a2b0-23929cd5f172"></p>
+
+_Small button_ :<br>
+<img src="https://github.com/user-attachments/assets/a50e9f75-b4bb-4ae4-952f-a115f732ad3b"></p></details>
+
+<details><summary>HLTB plugin size :</summary><br>  
+
+_Minimal size_ :<br>
+<img src="https://github.com/user-attachments/assets/5b9e70a5-261b-42eb-a767-a6884718c9be"></p>
+
+_Vanilla size_ :<br>
+<img src="https://github.com/user-attachments/assets/2effe843-aa17-49e0-b0cb-627759e35cd8"></p></details>
 </details>
 
 <p align="center">
@@ -1330,7 +1432,7 @@ _Visible_ :<br>
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | Download and install the latest release of Millennium [here](https://docs.steambrew.app/users/installing/) |
+| 1️⃣ | Download and install the latest release of Millennium [here](https://docs.steambrew.app/users/getting-started/installation) |
 | 2️⃣ | Go to `Steam menu` / `Millennium` / `Themes` / `Install a theme` |
 | 3️⃣ | Paste `F4XgbtTW4x5CJmi5DUK3` |
 | 4️⃣ | Refresh Steam when prompted<br> (a full reboot may be necessary) |
@@ -1379,7 +1481,7 @@ _Visible_ :<br>
 | Project / Author | Contribution |
 |------------------|--------------|
 | 🌹 [Rose's Metro for Steam](https://github.com/RoseTheFlower) | Initial theme base and inspiration |
-| ⚙️ [ShadowMonster99](https://github.com/ShadowMonster99/millennium-steam-patcher) | Millennium implementation |
+| ⚙️ [SteamClientHomebrew](https://github.com/SteamClientHomebrew/Millennium) | Millennium implementation |
 | 🌑 [Shiina](https://github.com/AikoMidori/steam-dark-mode/blob/master/webkit.css) | Dark webkit base |
 | 🎯 [Icons8](https://icons8.com) | Base64 icons |
 | 🔤 [CDNFonts](https://www.cdnfonts.com/) | Alternative fonts |
